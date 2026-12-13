@@ -79,3 +79,5 @@ If you do not edit your notes between now and December 18, the second export wil
 ## What we could not confirm
 
 Mem's pages do not say how large an export can get, how long a big library takes to prepare, or how note properties and tags come out in each destination. If your library is large, start the export early and keep the first ZIP until the second one checks out. We have not run the export ourselves. Everything above comes from Mem's published pages on the date shown.
+
+Related: another shutdown with a fixed deadline is covered in [Lemon Squeezy is shutting down on March 31, 2027: what should a solo maker do first?](https://brightiny9.github.io/en/lemonsqueezy-shutdown-what-to-do/).
