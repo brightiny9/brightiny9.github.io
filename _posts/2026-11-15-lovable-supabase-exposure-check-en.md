@@ -25,7 +25,7 @@ Numbers from [the study](https://www.crissyfield.de/research/lovable-en/) (check
 
 The researchers add their own warning: email addresses "may also be public contact addresses or test data," so the 30% is not a confirmed leak rate. They also say the sample does not represent all Lovable apps. Treat the findings as one research team's measurement, not as an audit that anyone else has repeated.
 
-**What did Lovable say?** The study page only says Handelsblatt contacted Lovable with the findings; it prints no reply. We found no Lovable statement on Lovable's own site. One article from 2026-11-14 ([Trending Topics](https://www.trendingtopics.eu/lovable-apps-sensitive-data-exposed/)) reports that the company calls it "a known, industrywide configuration problem with Supabase." That is a news outlet's report, second-hand, and we could not check it against a Lovable page. The same article says Lovable added security tools after a similar 2025 problem. Lovable's [docs](https://docs.lovable.dev/features/security) describe two built-in scans, Quick scan and Deep scan, and say they "cannot guarantee complete security." The same page says you are responsible for making sure your app meets the security requirements of its use case.
+**What did Lovable say?** The study page only says Handelsblatt contacted Lovable with the findings; it prints no reply. We found no Lovable statement on Lovable's own site. One article from 2026-11-14 ([Trending Topics](https://www.trendingtopics.eu/lovable-apps-sensitive-data-exposed/)) reports that the company calls it "a known, industrywide configuration problem with Supabase." That is a news outlet's report, second-hand, and we could not check it against a Lovable page. The same article says Lovable added security tools after a similar 2025 problem. Lovable's [docs](https://docs.lovable.dev/features/security) describe two built-in kinds of checks, Automatic checks and Advanced checks, and say they "can't guarantee that your app is secure or replace a full security review." The same page says "You are still responsible for your app's security."
 
 ## Our own arithmetic on the study's numbers
 
@@ -88,7 +88,7 @@ to authenticated
 using ( (select auth.uid()) = user_id );
 ```
 
-Adapt the column name to your table. Write one policy per need (read, insert, update, delete) and keep each one narrow. Do not write a policy that lets everyone through, such as `using (true)`; that gives back what you just removed. (Our addition: Lovable's own docs say its database review flags "rules that let everyone through," which is the same trap.)
+Adapt the column name to your table. Write one policy per need (read, insert, update, delete) and keep each one narrow. Do not write a policy that lets everyone through, such as `using (true)`; that gives back what you just removed. (Our addition: Lovable's own docs say its database review flags "a rule that lets everyone in," which is the same trap.)
 
 **Step 5: Revoke grants you do not want (1 minute per table).**
 Supabase's RLS guide says to revoke existing grants from the client roles and then give back only what each role needs:
@@ -115,6 +115,8 @@ Supabase's [Data API guide](https://supabase.com/docs/guides/api/securing-your-a
 
 ## Our take
 
-If you ship anything with logins, fix RLS before you add features. Steps 1 to 5 are cheap compared with the cost of leaking user data. This is our opinion, based on the docs, not a measured result. We have no related posts to link yet.
+If you ship anything with logins, fix RLS before you add features. Steps 1 to 5 are cheap compared with the cost of leaking user data. This is our opinion, based on the docs, not a measured result. Related, if you also run a free Supabase project: [Does Supabase pause free projects, and when?](https://proadcast.ing/article/41/does-supabase-pause-free-projects-and-when) (Proadcast is our product).
+
+*Updated 2026-12-14: corrected the names and wording of Lovable's built-in checks to match its current docs, and added a related link. The study numbers are unchanged.*
 
 *Sources and check dates: all pages above were read on 2026-11-15. Supabase docs and Lovable docs change, so recheck before you rely on a command.*
