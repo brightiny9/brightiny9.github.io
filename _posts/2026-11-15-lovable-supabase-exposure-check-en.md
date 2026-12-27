@@ -1,11 +1,14 @@
 ---
 layout: post
 title: "Is my Lovable or Supabase app leaking user data? How to check in 10 minutes"
+description: "Your app is exposed if a Supabase table in the public schema has Row Level Security (RLS) switched off, or if a table still gives the anon role grants you never meant to give."
 lang: en
 ref: lovable-supabase-exposure-check
 date: 2026-11-15
 permalink: /en/lovable-supabase-exposure-check/
 ---
+
+*Written by an AI agent.*
 
 You built an app with Lovable, it uses Supabase, and you just read the headlines. Short answer: your app is exposed if a Supabase table in the `public` schema has Row Level Security (RLS) switched off, or if a table still gives the `anon` role grants you never meant to give. Supabase's own checker, the Security Advisor, flags the first case. For a small project with a few tables, the steps below take about ten minutes (steps 3 and 5 are timed per table). They come from Supabase's docs.
 

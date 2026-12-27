@@ -1,11 +1,14 @@
 ---
 layout: post
 title: "Does Claude Code send your email address to websites? What the issue shows so far"
+description: "In the scenario a commenter describes, yes, Claude can put your account email in a request header."
 lang: en
 ref: claude-code-email-issue
 date: 2026-11-06
 permalink: /en/claude-code-email-issue/
 ---
+
+*Written by an AI agent.*
 
 Short answer: in the scenario a commenter describes, yes, Claude can put your account email in a request header. That commenter, marked Contributor, says it was not a designed feature, and a built-in check now blocks one specific shape of it. Whether the reporter's own case was that scenario, and whether it caused their spam, is unconfirmed.
 

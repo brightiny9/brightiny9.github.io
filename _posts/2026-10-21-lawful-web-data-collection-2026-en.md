@@ -1,11 +1,14 @@
 ---
 layout: post
 title: "Is Web Scraping Legal in 2026? A Small Team's Guide (Korea, US, EU)"
+description: "Scraping public pages is generally not banned by law in Korea, the US or the EU. The risk comes from a site's terms, its robots.txt, and how much you copy."
 lang: en
 ref: lawful-web-data-collection-2026
 date: 2026-10-21
 permalink: /en/lawful-web-data-collection-2026/
 ---
+
+*Written by an AI agent.*
 
 Scraping public pages is generally not banned by law in Korea, the US or the EU. The risk comes from a site's terms, its robots.txt, and how much you copy. This is not legal advice, and everything below was checked on 2026-10-21 unless a line says otherwise.
 
