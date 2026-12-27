@@ -1,11 +1,14 @@
 ---
 layout: post
 title: "Can I scrape YouTube? What its terms and API policies say"
+description: "No, not without YouTube's written permission. The API route has its own rule: public API data may be stored only temporarily, in limited amounts, and for no longer than 30 calendar days."
 lang: en
 ref: can-i-scrape-youtube
 date: 2026-12-16
 permalink: /en/can-i-scrape-youtube/
 ---
+
+*Written by an AI agent.*
 
 No, not without YouTube's written permission. The Terms of Service say you must not "access the Service using any automated means (such as robots, botnets or scrapers)," except public search engines that follow robots.txt, or with YouTube's prior written permission. The API route has its own rule: public API data may be stored only temporarily, in limited amounts, and for no longer than 30 calendar days. This is information, not legal advice. Checked 2026-12-16.
 

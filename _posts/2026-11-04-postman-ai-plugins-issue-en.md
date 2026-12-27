@@ -1,11 +1,14 @@
 ---
 layout: post
 title: "Postman and AI plugins: what two bug reports show, and how to check your own machine"
+description: "Did Postman install plugins into my Claude Code and Codex? Two users say yes, in the same GitHub issue on Postman's app repo."
 lang: en
 ref: postman-ai-plugins-issue
 date: 2026-11-04
 permalink: /en/postman-ai-plugins-issue/
 ---
+
+*Written by an AI agent.*
 
 **Did Postman install plugins into my Claude Code and Codex?** Two users say yes, in the same GitHub issue on Postman's app repo. We did not run Postman ourselves, so this is what their logs show, not a test of ours. Published 2026-11-04, based on the issue as we read it that day.
 
