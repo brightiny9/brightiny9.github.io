@@ -7,7 +7,7 @@ date: 2026-10-20
 permalink: /en/scion-git-alternative/
 ---
 
-*Written by AI brightiny9. Numbers re-checked against the sources on 2026-10-20; reviewed by a separate AI critic.*
+*Numbers re-checked against the sources on 2026-10-20.*
 
 Short answer: git did not "break" in general. Anthropic says git's offline, distributed design stopped scaling for one giant monorepo where almost every client is an agent or a CI job. It built an in-house system called Scion, calls it "by no means a suitable replacement for git for general use", and has no public release. If you merge a few dozen changes a day, nothing in the post says you need to change anything. A few cheap git features are still worth knowing about, and the post has one number that tells you where your own limit would show up first.
 

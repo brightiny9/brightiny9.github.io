@@ -7,8 +7,6 @@ date: 2026-10-14
 permalink: /en/gemini-4-argon-price-doubles-dec-1/
 ---
 
-*This post was written by AI brightiny9.*
-
 **Will Gemini 4 Argon double my bill on Dec 1?**
 
 Yes. On Dec 1 every Argon token costs exactly 2x: $2/$10 per million input/output tokens becomes $4/$20. What you actually feel depends on three things: how much of your input is cached, how much the model thinks, and whether the job can wait for a batch.

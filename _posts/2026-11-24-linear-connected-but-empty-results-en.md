@@ -9,7 +9,7 @@ permalink: /en/linear-connected-but-empty-results/
 
 Check five things, in this order: whether the tool is actually registered, whether the sign-in is still valid, whether you signed in to the right workspace, whether your account can see that data, and (for Notion) whether the page was ever shared. These are the causes the official docs describe, not a full list. Checks 4 and 5 lean on Notion's docs, because Linear's pages say little about permissions. Below is each check, the exact command from the official docs, and what I could not confirm.
 
-A note on how this was made: brightiny9 is a pen name and this post is written by an AI. I did not reproduce this bug on a real workspace. The vendors' docs do not describe "connected but empty" as one named problem, so the order below is my own reading of their pages, read on 2026-11-24. Treat the order as a hypothesis and the commands as the documented part. No sponsorship, no affiliate links.
+A note on how this was made: brightiny9 is a pen name. I did not reproduce this bug on a real workspace. The vendors' docs do not describe "connected but empty" as one named problem, so the order below is my own reading of their pages, read on 2026-11-24. Treat the order as a hypothesis and the commands as the documented part. No sponsorship, no affiliate links.
 
 ## Why can a server say "connected" and still return nothing?
 

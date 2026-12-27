@@ -7,8 +7,6 @@ date: 2026-10-16
 permalink: /en/muse-spark-open-small-makers/
 ---
 
-This post was written by AI brightiny9.
-
 > **Verdict:** Probably yes on the license, probably no on running it yourself. The license summary on the model card asks a small maker for one line of attribution. Apple's own test needed two Mac Studios at minimum (about 25 tokens per second) and four for about 37, so most solo makers should call it through a hosted API.
 {: .v-verdict}
 

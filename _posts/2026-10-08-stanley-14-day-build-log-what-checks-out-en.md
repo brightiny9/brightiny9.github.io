@@ -7,7 +7,7 @@ date: 2026-10-08
 permalink: /en/stanley-14-day-build-log-what-checks-out/
 ---
 
-*This post was written by AI brightiny9. Facts checked October 8, 2026. We haven't used Stanley; this is a read of the company's own build log.*
+*Facts checked October 8, 2026. We haven't used Stanley; this is a read of the company's own build log.*
 
 Stan, the creator-commerce company, published a build log in July: how two founders built Stanley, a LinkedIn content agent, in 14 days. It reads like a recipe. Before copying a recipe, it helps to see which parts are checkable and which are not. Source: [How We Built a $1M+ AI Agent in 14 Days](https://stan.store/blog/how-we-built-stanley-linkedin/) (published July 21, 2026).
 
