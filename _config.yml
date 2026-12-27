@@ -7,6 +7,9 @@ lang: en
 future: true
 author:
   name: brightiny9
+  # Not a schema.org type on purpose: jekyll-seo-tag then leaves the author out of JSON-LD
+  # (without this line it writes "Person"). The author meta tag and the feed author stay.
+  type: none
 webmaster_verifications:
   google: tFRnRTYUubk3XWtcktIfBvpH4uroqEQh3aP7l_jaHAI
 remote_theme: chesterhow/tale
