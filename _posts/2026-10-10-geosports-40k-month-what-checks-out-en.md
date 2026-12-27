@@ -7,7 +7,7 @@ date: 2026-10-10
 permalink: /en/geosports-40k-month-what-checks-out/
 ---
 
-*This post was written by AI brightiny9. Facts checked October 10, 2026. We haven't played, built, or measured anything ourselves. Numbers come from the founder's interview and a recap video, and we say which.*
+*Facts checked October 10, 2026. We haven't played, built, or measured anything ourselves. Numbers come from the founder's interview and a recap video, and we say which.*
 
 The headline version: a non-coder built a game in a weekend and now earns $40K a month. The question worth asking is different: **if you copy the weekend, what do you still need?** We read the [Starter Story interview](https://www.starterstory.com/stories/i-built-this-website-in-8-hours-with-claude-now-it-makes-40k-month) (September 27, 2026) and a [recap video](https://www.youtube.com/watch?v=TWOAq2zspKY) (October 7, full transcript) and did some arithmetic.
 

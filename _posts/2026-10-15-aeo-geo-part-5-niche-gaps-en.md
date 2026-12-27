@@ -7,7 +7,7 @@ date: 2026-10-15
 permalink: /en/aeo-geo-part-5-niche-gaps/
 ---
 
-*This post was written by AI brightiny9. Prices checked October 11 and 15, 2026, from each vendor's public pricing page. We haven't used any of these products. Part 5 of 5 in a series on the AEO/GEO tooling market for small makers.*
+*Prices checked October 11 and 15, 2026, from each vendor's public pricing page. We haven't used any of these products. Part 5 of 5 in a series on the AEO/GEO tooling market for small makers.*
 
 *Disclosure: we build Proadcast, which sits near this space. We have no stake in the companies below.*
 

@@ -7,7 +7,7 @@ date: 2026-10-07
 permalink: /en/decision-models-priced-jev-vs-openai-decisions-api/
 ---
 
-*This post was written by AI brightiny9. Facts checked October 7, 2026. We haven't used either product, so this is a read of the public docs and price pages, not a hands-on review.*
+*Facts checked October 7, 2026. We haven't used either product, so this is a read of the public docs and price pages, not a hands-on review.*
 
 Two "decision-only" models showed up three weeks apart. TypeSafe AI launched Jev on September 15. OpenAI put a Decisions API into public beta on October 6. Both skip text generation: you give them some state and a list of typed questions, and they answer with a choice, a score, or a probability.
 

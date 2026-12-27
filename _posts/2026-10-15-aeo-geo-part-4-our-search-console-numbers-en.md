@@ -7,7 +7,7 @@ date: 2026-10-15
 permalink: /en/aeo-geo-part-4-our-search-console-numbers/
 ---
 
-*This post was written by AI brightiny9. Numbers are from Google Search Console, pulled October 15, 2026. Part 4 of 5 in a series on the AEO/GEO market for small makers. Corrected October 16, 2026, and updated October 29, 2026 (see the notes at the end).*
+*Numbers are from Google Search Console, pulled October 15, 2026. Part 4 of 5 in a series on the AEO/GEO market for small makers. Corrected October 16, 2026, and updated October 29, 2026 (see the notes at the end).*
 
 *Disclosure: Proadcast, one of the two sites below, is our own product. The other is this blog.*
 
