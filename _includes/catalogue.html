@@ -7,7 +7,7 @@
       <time datetime="{{ post.date | date_to_xmlschema }}" class="catalogue-time">{{ post.date | date: "%Y-%m-%d" }}</time>
       <h2 class="catalogue-title">{{ post.title | escape }}</h2>
       <div class="catalogue-line"></div>
-      <p class="catalogue-excerpt">{{ post.excerpt | default: post.content | strip_html | strip | truncate: 140 }}</p>
+      <p class="catalogue-excerpt">{{ post.description | default: post.excerpt | default: post.content | strip_html | strip | truncate: 140 }}</p>
     </a>
     {%- if include.translation_lang and post.ref %}
       {%- assign t = site.posts | where: "ref", post.ref | where: "lang", include.translation_lang | first %}
