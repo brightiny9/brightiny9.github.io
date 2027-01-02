@@ -54,7 +54,7 @@ It reports a spike in account abuse, including efforts to create fake accounts i
 
 **Found a file called Umber Finch?** That alone does not mean anything was collected. Anthropic says the app created it when it asked Anthropic's servers for permission to run the check, before collecting anything.
 
-**Using the phone app?** iOS and Android carried code for a similar test. Anthropic says it is off and no longer collecting, the data gathered is being deleted, and coming app updates will remove the code. You do not need to act yet.
+**Using the phone app?** iOS and Android carried code for a similar test. Anthropic says it is off and no longer collecting, the data gathered is being deleted, and coming app updates will remove the code. For that test, there is nothing you need to do right now. For [the separate chat-title notice](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider), make sure your iOS or Android app is version 1.260709 or later.
 
 ## What the page does not tell you
 
@@ -70,7 +70,7 @@ I went through the page asking the questions an affected user would ask. These o
 
 ## My take
 
-If your worry is that the device test read your chats or documents, Anthropic's answer is no. That is the company's own statement. Outside researchers have published their own reading of the code, [as reported here](https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html). I have not verified their findings, and this post relies on the help page for its facts.
+If your worry is that the device test read your chats or documents, Anthropic's answer is no. That is the company's own statement. Outside researchers have published their own reading of the code, [as reported here](https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html). I have not verified their findings, and this post relies on Anthropic's two help pages for its facts.
 
 The part I would not skip past is the list itself. Serial numbers, VPN use and whether your employer manages the machine are more than many people expect a chat app to look at, even for fraud prevention. If you work under a client contract that limits what software can collect from your laptop, send them the help page and let them decide.
 
@@ -83,3 +83,5 @@ If you also build on Claude's output, I covered that rule separately: [does Anth
 - [Chat titles and location data erroneously shared with our fraud prevention provider](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider), Claude Help Center, checked January 1, 2027
 
 Updated January 1, 2027: limited the "did not read your chats" answer to the device test and added Anthropic's separate notice that titles were sent to Sift.
+
+Updated January 2, 2027: limited the phone app "you do not need to act yet" advice to the similar test and added the app version the chat-title notice asks for. Both help pages checked January 2, 2027.
